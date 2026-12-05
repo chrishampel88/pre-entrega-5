@@ -1,0 +1,58 @@
+[
+  {
+    "tipo": "usuario",
+    "texto": "¿Cuántos pedidos tuvo el cliente 102 y cuál fue el total?"
+  },
+  {
+    "tipo": "usuario",
+    "texto": "¿Cuántos pedidos tuvo el cliente 102 y cuál fue el total?"
+  },
+  {
+    "tipo": "usuario",
+    "texto": "¿Cuántos pedidos tuvo el cliente 102 y cuál fue el total?"
+  },
+  {
+    "tipo": "usuario",
+    "texto": "¿Cuántos pedidos tuvo el cliente 102 y cuál fue el total?"
+  },
+  {
+    "tipo": "llamada_herramienta",
+    "herramienta": "buscar_pedidos",
+    "argumentos": {
+      "cliente_id": 102
+    }
+  },
+  {
+    "tipo": "resultado_herramienta",
+    "herramienta": "buscar_pedidos",
+    "resultado": "{\"cliente_id\": 102, \"pedidos\": [{\"pedido_id\": 501, \"fecha\": \"2026-11-10\"}, {\"pedido_id\": 502, \"fecha\": \"2026-11-15\"}, {\"pedido_id\": 503, \"fecha\": \"2026-11-20\"}]}"
+  },
+  {
+    "tipo": "llamada_herramienta",
+    "herramienta": "calcular_total",
+    "argumentos": {
+      "pedido_ids": [
+        501,
+        502,
+        503
+      ]
+    }
+  },
+  {
+    "tipo": "resultado_herramienta",
+    "herramienta": "calcular_total",
+    "resultado": "{\"cantidad\": 3, \"total\": 14500}"
+  },
+  {
+    "tipo": "respuesta_agente",
+    "texto": "El cliente 102 tuvo 3 pedidos y el total es de 14,500."
+  },
+  {
+    "tipo": "usuario",
+    "texto": "¿Y cuál fue el último pedido?"
+  },
+  {
+    "tipo": "respuesta_agente",
+    "texto": "El último pedido del cliente 102 fue el pedido ID 503, realizado el 20 de noviembre de 2026."
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "nota": "EJEMPLO ILUSTRATIVO; no es una ejecución real. Ejecutar python main.py --demo para generar traza.json auténtica.",
+  "pasos": [
+    {"tipo": "usuario", "texto": "¿Cuántos pedidos tuvo el cliente 102 y cuál fue el total?"},
+    {"tipo": "llamada_herramienta", "herramienta": "buscar_pedidos", "argumentos": {"cliente_id": 102}},
+    {"tipo": "resultado_herramienta", "herramienta": "buscar_pedidos", "resultado": "IDs 501, 502, 503"},
+    {"tipo": "llamada_herramienta", "herramienta": "calcular_total", "argumentos": {"pedido_ids": [501, 502, 503]}},
+    {"tipo": "resultado_herramienta", "herramienta": "calcular_total", "resultado": "cantidad=3, total=14500"},
+    {"tipo": "respuesta_agente", "texto": "El cliente 102 tuvo 3 pedidos por un total de $14.500."}
+  ]
+}
